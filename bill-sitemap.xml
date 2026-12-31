@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://billtracking.org/us/b/119-hr-5682</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://billtracking.org/us/b/119-s-296</loc><lastmod>2026-12-31</lastmod></url>
+  <url><loc>https://billtracking.org/us/b/119-s-5848</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-494</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-5948</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-5985</loc><lastmod>2026-12-31</lastmod></url>
@@ -140,7 +143,6 @@
   <url><loc>https://billtracking.org/us/b/119-s-257</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-277</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-282</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://billtracking.org/us/b/119-s-296</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-3467</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-4035</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-5691</loc><lastmod>2026-12-24</lastmod></url>
@@ -255,8 +257,6 @@
   <url><loc>https://billtracking.org/us/b/119-sres-1005</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-sres-1006</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-sres-983</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://billtracking.org/us/b/119-s-5848</loc><lastmod>2026-12-19</lastmod></url>
-  <url><loc>https://billtracking.org/us/b/119-hr-5682</loc><lastmod>2026-12-19</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-s-2220</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-hr-185</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://billtracking.org/us/b/119-hr-9606</loc><lastmod>2026-12-18</lastmod></url>
